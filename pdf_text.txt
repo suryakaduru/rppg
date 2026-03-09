@@ -1,0 +1,115 @@
+ 
+Founding Engineer (CTO Track) Technical Exercise 
+(Link to Job Description) 
+ 
+ 
+ 
+Real-Time Camera-Based Vital Signs (rPPG) 
+ 
+We value your time and are impressed with your profile already. To respect your time and 
+interest we’re directly sharing a scheduling link for the interview here. 
+ 
+Please book a time on the calendar once you’ve completed the technical exercise. Feel free 
+to reach out with any questions at founders@wiseai.care  
+ 
+Objective: build a minimal web application that estimates heart rate from a live webcam 
+feed using remote photoplethysmography (rPPG) (use publicly available models). This 
+exercise doesn’t involve building anything from scratch.  
+The goal is to evaluate your ability to combine: 
+●​ computer vision 
+●​ signal processing 
+●​ real-time systems 
+●​ product engineering 
+This is similar to the type of technology used to estimate vitals from cameras during 
+video calls or telehealth visits. 
+Core Task: Build a simple web app that 
+1.​ Captures live video from a webcam 
+2.​ Detects a face region 
+3.​ Extracts rPPG signals from the face 
+4.​ Estimates heart rate in real time 
+5.​ Displays: 
+○​ Live heart rate 
+○​ Confidence score or signal quality 
+○​ Average HR after the session ends. 
+Minimum session length: 60 seconds 
+ 
+Implementation Options. You may implement this in any of the following ways: 
+Option A: Integrate an existing model 
+Use APIs or models such as: 
+●​ https://catalog.ngc.nvidia.com/orgs/nvidia/teams/tao/models/heartra
+tenet 
+●​ https://presagetechnologies.com/ 
+●​ https://vitalvideos.org/ 
+Option B: Implement a basic rPPG pipeline 
+For example: 
+1.​ Face detection (MediaPipe / OpenCV / Dlib) 
+2.​ Extract RGB signal from cheek/forehead region 
+3.​ Apply: 
+○​ temporal smoothing 
+○​ bandpass filtering (~0.7 - 4 Hz) 
+4.​ Estimate heart rate via: 
+○​ FFT 
+○​ peak detection 
+A simple implementation is perfectly fine. 
+UI Requirements: The interface should show: 
+During measurement 
+●​ camera feed 
+●​ heart rate estimate 
+●​ signal quality indicator 
+After measurement 
+●​ average HR 
+●​ measurement duration 
+●​ confidence / stability 
+Key Engineering Considerations 
+ 
+Your implementation should consider at least some of the following real-world issues: 
+●​ Motion artifacts 
+●​ Lighting changes 
+●​ Frame rate variability 
+●​ Face distance from camera 
+●​ Signal smoothing or stabilization 
+You don't need to solve everything perfectly, but we want to see how you think about 
+them. 
+Deliverables 
+Please submit: the link to the website/any other medium for testing 
+Bonus (Optional but Valuable) 
+These help us understand deeper engineering intuition. 
+Signal Quality. Implement a simple signal quality check, for example: 
+●​ lighting threshold 
+●​ motion detection 
+●​ face stability 
+Performance Optimization. Explain how you would improve: 
+●​ latency 
+●​ stability 
+●​ accuracy 
+Device Variability. Test on two different cameras if possible: 
+●​ laptop webcam 
+●​ smartphone 
+Ground Truth. Compare against: 
+●​ pulse oximeter 
+●​ smartwatch 
+●​ phone camera app 
+ 
+Even rough comparisons are useful. 
+Follow-Up Discussion (Final Round) 
+Candidates will present their approach and discuss: 
+1.​ How to improve accuracy 
+2.​ How to scale to millions of users 
+3.​ How to deploy inside video platforms (e.g., Zoom) 
+4.​ How to handle different cameras, lighting, and bandwidth 
+Time Expectation 
+We encourage candidates to use AI tools to build quickly. We do not expect a 
+production-grade product.  
+We care far more about: 
+●​ engineering judgment 
+●​ ability to ship quickly 
+●​ system thinking 
+than perfect model performance. 
+What We’re Actually Evaluating 
+This assignment helps us understand: 
+●​ computer vision intuition 
+●​ signal processing understanding 
+●​ ability to build real-time systems 
+●​ product engineering instincts 
+●​ ability to reason about camera-based health sensing 
+ 

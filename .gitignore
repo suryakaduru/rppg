@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.mp4
+*.pdf
+*.etlt
+.DS_Store
+*.pyc
